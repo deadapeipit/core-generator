@@ -1,0 +1,22 @@
+# Core AI Question Generator - Requirements
+# Compatible with Python 3.10 - 3.13
+
+# Web Framework
+fastapi>=0.115.0
+
+# ASGI Server
+uvicorn[standard]>=0.32.0
+
+# Data Validation (use newer version for Python 3.13 compatibility)
+pydantic>=2.10.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+anthropic>=0.30.0
+
+# Testing
+pytest>=8.3.0
+httpx>=0.27.0
+
+# Optional: Settings Management
+pydantic-settings>=2.6.0
